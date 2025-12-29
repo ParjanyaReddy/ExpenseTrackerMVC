@@ -1,0 +1,9 @@
+flask
+flask-sqlalchemy
+pymysql
+flask-login
+python-dotenv
+werkzeug
+pandas
+openpyxl
+xhtml2pdf
